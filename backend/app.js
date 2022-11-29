@@ -10,7 +10,9 @@ const app = express();
 
 mongoose
   .connect(
-    "mongodb+srv://manthanank:REDACTED_MONGODB_PASSWORD@cluster0.re3ha3x.mongodb.net/mean-app"
+    "mongodb+srv://manthanank:" +
+      process.env.MONGO_ATLAS_PW +
+      "@cluster0.re3ha3x.mongodb.net/mean-app"
     // "mongodb+srv://max:REDACTED_MONGODB_PASSWORD@cluster0-ntrwp.mongodb.net/node-angular?retryWrites=true"
   )
   .then(() => {
